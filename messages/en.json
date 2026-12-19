@@ -185,8 +185,8 @@
         "Creates reply drafts automatically; a person checks before sending",
         "Phone numbers and email addresses are masked before reaching the AI"
       ],
-      "result": "44 tests, including one that proves it never sends email",
-      "images": []
+      "result": "18 of 20 sample emails sorted correctly, at about ¥0.04 per email",
+      "images": ["Processing log (category, urgency, summary, cost)", "Inbox with triage labels", "Reply draft (never sent)"]
     },
     "formAutoReply": {
       "title": "Form auto-reply, Slack alerts and reminders",
