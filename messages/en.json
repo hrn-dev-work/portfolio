@@ -118,5 +118,146 @@
     "label": "Language",
     "ja": "日本語",
     "en": "English"
+  },
+  "Tabs": {
+    "label": "Switch page",
+    "profile": "Profile",
+    "works": "Works"
+  },
+  "Works": {
+    "metaTitle": "Works | HRN Backend Engineer",
+    "metaDescription": "Eight sample apps built for real client needs: booking management, Stripe checkout, Google Apps Script automation and WordPress fixes. Screenshots and tested code are public.",
+    "eyebrow": "Works",
+    "heading": "Sample apps that cut manual work and mistakes",
+    "lead": "Double bookings, half a day lost to month-end invoices, a macro nobody can read anymore. Each sample targets a common problem at a small business. You can check the working screens and the tested code for every one of them.",
+    "stats": {
+      "works": { "value": "8", "label": "Public samples" },
+      "tests": { "value": "160+", "label": "Automated tests" },
+      "years": { "value": "7 yrs", "label": "Java / PHP in production" }
+    },
+    "filterLabel": "Filter by type",
+    "filters": {
+      "all": "All",
+      "web": "Web apps (Laravel)",
+      "automation": "Automation (GAS)",
+      "wordpress": "WordPress fixes"
+    },
+    "featuredBadge": "Featured",
+    "inProgressBadge": "Coming soon",
+    "inProgressNote": "Screenshots are on the way. The design and tests are already on GitHub.",
+    "problemLabel": "Problem",
+    "pointsLabel": "What it does",
+    "resultLabel": "Highlight",
+    "testsLabel": "{count} automated tests",
+    "repoLabel": "View code (GitHub)",
+    "noRepoNote": "Shown in my CrowdWorks portfolio",
+    "viewImage": "Enlarge image: {alt}",
+    "close": "Close",
+    "prev": "Previous image",
+    "next": "Next image",
+    "reservation": {
+      "title": "Booking & customer management app",
+      "problem": "Bookings come in by phone, paper and LINE, causing double bookings and misses",
+      "points": [
+        "Weekly calendar for staff and an online booking page for customers",
+        "Overlapping bookings are rejected no matter where they come from",
+        "Customer records (search, visit notes, history) and menu management"
+      ],
+      "result": "Booking rules (hours, closed days, 30-min slots) covered by 37 tests",
+      "images": ["Weekly booking calendar", "Customer booking page", "Overlapping bookings are rejected", "Customer details"]
+    },
+    "stripeCheckout": {
+      "title": "Course sign-up page with Stripe checkout",
+      "problem": "Sign-ups and payments are separate, so matching them takes hours",
+      "points": [
+        "Sign-up and card payment in a single flow",
+        "Stripe webhooks are signature-verified before marking an order paid",
+        "Admin screen with sign-ups, payment status and revenue"
+      ],
+      "result": "Test mode only: the app refuses to start with a live key",
+      "images": ["Sign-up page", "After payment", "Admin: sign-up list"]
+    },
+    "aiMailTriage": {
+      "title": "AI triage and reply drafts for inquiry emails",
+      "problem": "Reading and sorting inquiry emails takes 30 minutes every day",
+      "points": [
+        "Claude sorts Gmail inquiries into 6 categories with urgency and a 3-line summary",
+        "Creates reply drafts automatically; a person checks before sending",
+        "Phone numbers and email addresses are masked before reaching the AI"
+      ],
+      "result": "44 tests, including one that proves it never sends email",
+      "images": []
+    },
+    "formAutoReply": {
+      "title": "Form auto-reply, Slack alerts and reminders",
+      "problem": "Form sign-ups get noticed late and confirmations are sent by hand",
+      "points": [
+        "Instant auto-reply with a message tailored to each course",
+        "Slack alert to staff and a status column added automatically",
+        "Reminder email the morning before each booking"
+      ],
+      "result": "Starts in test mode so no customer gets a stray email",
+      "images": ["Auto-reply email", "Sign-up form", "Response sheet with status"]
+    },
+    "invoicePdf": {
+      "title": "Bulk invoice PDFs with email drafts",
+      "problem": "Month-end invoices are made one client at a time and attached by hand",
+      "points": [
+        "Builds a PDF invoice per client from a line-item sheet and saves it to Drive",
+        "Creates a Gmail draft with the PDF attached",
+        "Totals and tax per rate, meeting Japan's qualified invoice rules"
+      ],
+      "result": "Invoices and drafts for 5 clients in 31.1 seconds (measured)",
+      "images": ["Generated invoice PDF", "Line-item sheet", "Issue log"]
+    },
+    "vbaToGas": {
+      "title": "Excel macro migration to Google Sheets",
+      "problem": "After moving to Google Sheets, the old Excel macros stopped working",
+      "points": [
+        "Reads someone else's macro and writes it up as a procedure",
+        "Rewrites it in Google Apps Script",
+        "Compares old and new output cell by cell on the same input"
+      ],
+      "result": "Zero differences across 54 records",
+      "images": ["Before/after diff check", "Original VBA macro", "GAS result by person"]
+    },
+    "caseManager": {
+      "title": "Case tracking sheet automation",
+      "problem": "Input mistakes, missed deadlines and month-end totals in a case sheet",
+      "points": [
+        "Highlights missing fields and invalid dates in red",
+        "Emails each owner one digest of cases near their deadline",
+        "Builds a monthly summary by month and owner in one click"
+      ],
+      "result": "Validation and summary logic split out and checked with Node.js",
+      "images": ["Input check", "Automation menu", "Monthly summary"]
+    },
+    "wordpressFix": {
+      "title": "WordPress contact form fixes",
+      "problem": "Broken mobile layout, missing auto-replies and no confirmation step",
+      "points": [
+        "Fixed mobile overflow with child-theme CSS",
+        "Reworked Contact Form 7 mail settings so auto-replies arrive",
+        "Added phone, preferred date, consent and a confirmation screen"
+      ],
+      "result": "Fixed in staging first, then delivered with a rollout guide",
+      "images": ["Mobile layout before/after", "Form fields before/after", "Emails before/after"]
+    },
+    "process": {
+      "heading": "How I work",
+      "tagline": "So you can hand it off with confidence",
+      "steps": [
+        { "title": "Understand the problem", "body": "I learn your current steps and where time goes, then confirm scope and price up front." },
+        { "title": "Build in a safe environment", "body": "I never touch production directly. I build with sample data or test mode and verify with automated tests." },
+        { "title": "Deliver with a guide", "body": "You get a guide with screenshots and how to change settings. Small follow-up fixes are welcome." }
+      ]
+    },
+    "cta": {
+      "heading": "Facing a similar problem?",
+      "body": "Whether you want something like these for your business or just a quote, feel free to reach out.",
+      "button": "Contact me by email",
+      "mailSubject": "Inquiry from your Works page",
+      "mailBody": "Name:\nCompany:\nSample of interest:\nWhat you need:\n"
+    }
   }
 }
