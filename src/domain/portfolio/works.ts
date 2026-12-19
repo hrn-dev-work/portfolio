@@ -38,11 +38,14 @@ export const workViews: WorkView[] = [
     key: "aiMailTriage",
     category: "automation",
     featured: true,
-    inProgress: true,
     stack: ["Google Apps Script", "Gmail", "Claude API", "Node.js"],
     tests: 44,
     repoUrl: repo("portfolio-ai-mail-triage-gas"),
-    images: []
+    images: [
+      { src: "/works/ai-mail-triage/2-log.png", width: 1262, height: 680 },
+      { src: "/works/ai-mail-triage/1-inbox.png", width: 2495, height: 801 },
+      { src: "/works/ai-mail-triage/3-draft.png", width: 2495, height: 592 }
+    ]
   },
   {
     key: "formAutoReply",
