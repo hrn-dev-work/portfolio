@@ -2,7 +2,6 @@ import { hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
-import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import {
   CareerSection,
   ContactSection,
@@ -10,6 +9,7 @@ import {
   ProjectsSection,
   SkillsSection
 } from "@/components/sections";
+import { SiteHeader } from "@/components/SiteHeader";
 import { routing } from "@/i18n/routing";
 
 export default async function Home({
@@ -25,9 +25,7 @@ export default async function Home({
 
   return (
     <main className="mx-auto min-h-screen w-full max-w-6xl cursor-default px-4 py-8 sm:px-6 md:px-10 md:py-16">
-      <header className="mb-4 flex items-center justify-end sm:mb-6">
-        <LanguageSwitcher />
-      </header>
+      <SiteHeader />
 
       <HeroSection />
       <SkillsSection />

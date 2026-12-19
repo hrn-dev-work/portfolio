@@ -4,7 +4,7 @@ import { routing } from "@/i18n/routing";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
-const paths = ["/"] as const;
+const paths = ["/", "/works"] as const;
 
 function buildUrl(locale: string, path: string) {
   const suffix = path === "/" ? "" : path;

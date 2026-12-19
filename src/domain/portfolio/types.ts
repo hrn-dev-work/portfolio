@@ -9,6 +9,16 @@ export type ProjectKey =
   | "medicalApp"
   | "vulnerabilityPlatform"
   | "hrSystem";
+export type WorkKey =
+  | "reservation"
+  | "stripeCheckout"
+  | "aiMailTriage"
+  | "formAutoReply"
+  | "invoicePdf"
+  | "vbaToGas"
+  | "caseManager"
+  | "wordpressFix";
+export type WorkCategory = "web" | "automation" | "wordpress";
 export type CareerKey = "senior" | "midlevel" | "junior";
 
 export type FeaturedSkillView = {
@@ -38,4 +48,24 @@ export type ProjectView = {
 
 export type CareerView = {
   key: CareerKey;
+};
+
+export type WorkImage = {
+  src: string;
+  width: number;
+  height: number;
+};
+
+export type WorkView = {
+  key: WorkKey;
+  category: WorkCategory;
+  stack: string[];
+  /** 自動テストの本数（README記載の値） */
+  tests: number;
+  /** 一覧の先頭に「代表作」として目立たせる */
+  featured?: boolean;
+  /** 公開準備中（画面画像なし）の作品 */
+  inProgress?: boolean;
+  repoUrl?: string;
+  images: WorkImage[];
 };
