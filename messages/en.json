@@ -126,13 +126,13 @@
   },
   "Works": {
     "metaTitle": "Works | HRN Backend Engineer",
-    "metaDescription": "Ten sample apps built for real client needs: booking management, Stripe checkout, Google Apps Script automation and WordPress fixes. Screenshots and tested code are public.",
+    "metaDescription": "Eleven sample apps built for real client needs: booking management, Stripe checkout, Google Apps Script automation and WordPress fixes. Screenshots and tested code are public.",
     "eyebrow": "Works",
     "heading": "Sample apps that cut manual work and mistakes",
     "lead": "Double bookings, half a day lost to month-end invoices, a macro nobody can read anymore. Each sample targets a common problem at a small business. You can check the working screens and the tested code for every one of them.",
     "stats": {
-      "works": { "value": "10", "label": "Public samples" },
-      "tests": { "value": "250+", "label": "Automated tests" },
+      "works": { "value": "11", "label": "Public samples" },
+      "tests": { "value": "280+", "label": "Automated tests" },
       "years": { "value": "7 yrs", "label": "Java / PHP in production" }
     },
     "filterLabel": "Filter by type",
@@ -231,6 +231,17 @@
       ],
       "result": "474 rows imported in 5.4 seconds, 12 duplicates removed (measured)",
       "images": ["Summary: monthly sales, ranking, stock alerts, chart", "The two raw CSVs (Shift_JIS shows garbled)", "Unified table"]
+    },
+    "webWatch": {
+      "title": "Daily price and stock tracking with change alerts",
+      "problem": "Checking the same pages for price and stock changes every morning",
+      "points": [
+        "Fetches set pages once a day and logs price and stock to a sheet",
+        "Compares with the previous day and colors price rises, drops and stock changes",
+        "Notifies Slack only when something changed, and also on fetch errors"
+      ],
+      "result": "60 items across 3 pages in 7.4 seconds, with 3-second gaps to stay polite",
+      "images": ["Practice site and the latest sheet", "Latest sheet (2 price drops in green)", "Notice log (messages recorded in test mode)"]
     },
     "vbaToGas": {
       "title": "Excel macro migration to Google Sheets",

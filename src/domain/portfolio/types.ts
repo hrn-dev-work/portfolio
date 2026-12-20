@@ -17,6 +17,7 @@ export type WorkKey =
   | "lineBot"
   | "invoicePdf"
   | "ecCsvSummary"
+  | "webWatch"
   | "vbaToGas"
   | "caseManager"
   | "wordpressFix";
