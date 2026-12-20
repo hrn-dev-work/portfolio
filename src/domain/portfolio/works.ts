@@ -97,6 +97,18 @@ export const workViews: WorkView[] = [
     ]
   },
   {
+    key: "webWatch",
+    category: "automation",
+    stack: ["Google Apps Script", "UrlFetchApp", "スプレッドシート", "Slack", "Node.js"],
+    tests: 31,
+    repoUrl: repo("portfolio-web-watch-gas"),
+    images: [
+      { src: "/works/web-watch/0-cover.png", width: 1600, height: 1000 },
+      { src: "/works/web-watch/2-latest.png", width: 1040, height: 298 },
+      { src: "/works/web-watch/3-notice-log.png", width: 1056, height: 120 }
+    ]
+  },
+  {
     key: "vbaToGas",
     category: "automation",
     stack: ["Excel VBA", "Google Apps Script", "Node.js", "Python"],
