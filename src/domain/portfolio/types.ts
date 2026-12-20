@@ -14,6 +14,7 @@ export type WorkKey =
   | "stripeCheckout"
   | "aiMailTriage"
   | "formAutoReply"
+  | "lineBot"
   | "invoicePdf"
   | "vbaToGas"
   | "caseManager"

@@ -60,6 +60,19 @@ export const workViews: WorkView[] = [
     ]
   },
   {
+    key: "lineBot",
+    category: "automation",
+    stack: ["Google Apps Script", "LINE Messaging API", "スプレッドシート", "Node.js"],
+    tests: 45,
+    repoUrl: repo("portfolio-line-bot-gas"),
+    images: [
+      { src: "/works/line-bot/0-cover.png", width: 1600, height: 1000 },
+      { src: "/works/line-bot/1-faq.png", width: 433, height: 530 },
+      { src: "/works/line-bot/2-reservation.png", width: 711, height: 1270 },
+      { src: "/works/line-bot/3-sheet.png", width: 660, height: 90 }
+    ]
+  },
+  {
     key: "invoicePdf",
     category: "automation",
     stack: ["Google Apps Script", "Googleドキュメント", "Gmail", "Node.js"],
