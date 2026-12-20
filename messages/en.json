@@ -126,13 +126,13 @@
   },
   "Works": {
     "metaTitle": "Works | HRN Backend Engineer",
-    "metaDescription": "Eight sample apps built for real client needs: booking management, Stripe checkout, Google Apps Script automation and WordPress fixes. Screenshots and tested code are public.",
+    "metaDescription": "Nine sample apps built for real client needs: booking management, Stripe checkout, Google Apps Script automation and WordPress fixes. Screenshots and tested code are public.",
     "eyebrow": "Works",
     "heading": "Sample apps that cut manual work and mistakes",
     "lead": "Double bookings, half a day lost to month-end invoices, a macro nobody can read anymore. Each sample targets a common problem at a small business. You can check the working screens and the tested code for every one of them.",
     "stats": {
-      "works": { "value": "8", "label": "Public samples" },
-      "tests": { "value": "160+", "label": "Automated tests" },
+      "works": { "value": "9", "label": "Public samples" },
+      "tests": { "value": "200+", "label": "Automated tests" },
       "years": { "value": "7 yrs", "label": "Java / PHP in production" }
     },
     "filterLabel": "Filter by type",
@@ -198,6 +198,17 @@
       ],
       "result": "Starts in test mode so no customer gets a stray email",
       "images": ["Auto-reply email", "Sign-up form", "Response sheet with status"]
+    },
+    "lineBot": {
+      "title": "LINE auto-reply bot (FAQ, menu, bookings)",
+      "problem": "Answering the same questions about hours and parking on LINE every day",
+      "points": [
+        "Instant answers for the menu and FAQs, editable in a spreadsheet",
+        "Bookings by buttons (date, time, party size), logged with a booking number",
+        "Questions it can't answer get a call-back reply and land on a to-do sheet"
+      ],
+      "result": "Uses reply messages only, so it costs nothing on LINE's free plan",
+      "images": ["Instant FAQ answers and button booking", "Unanswerable questions get a call-back", "Choose date, time and party size by buttons", "Booking sheet (no names or LINE IDs stored)"]
     },
     "invoicePdf": {
       "title": "Bulk invoice PDFs with email drafts",
