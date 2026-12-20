@@ -16,6 +16,7 @@ export type WorkKey =
   | "formAutoReply"
   | "lineBot"
   | "invoicePdf"
+  | "ecCsvSummary"
   | "vbaToGas"
   | "caseManager"
   | "wordpressFix";
