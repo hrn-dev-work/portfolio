@@ -85,6 +85,18 @@ export const workViews: WorkView[] = [
     ]
   },
   {
+    key: "ecCsvSummary",
+    category: "automation",
+    stack: ["Google Apps Script", "CSV（UTF-8 / Shift_JIS）", "スプレッドシート", "Node.js"],
+    tests: 44,
+    repoUrl: repo("portfolio-ec-csv-summary-gas"),
+    images: [
+      { src: "/works/ec-csv/3-summary.png", width: 1030, height: 693 },
+      { src: "/works/ec-csv/1-before-csv.png", width: 1720, height: 480 },
+      { src: "/works/ec-csv/2-unified.png", width: 1060, height: 528 }
+    ]
+  },
+  {
     key: "vbaToGas",
     category: "automation",
     stack: ["Excel VBA", "Google Apps Script", "Node.js", "Python"],
